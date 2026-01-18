@@ -1,0 +1,139 @@
+/* Como inicio vemos el body que es el estilo base de toda nuestra
+página, en este caso con arial y un fondo de color gris*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+}
+
+/* Comando para que en el encabezado aparezca con un color.
+Centra el texto y le da espacio interno (padding) para que no se vea apretado. */
+.encabezado {
+    background: linear-gradient(135deg, #2c3e50, #4a6fa5);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/*Utilize Flexbox para poner elementos elementos uno al lado de otro
+y el gap para dejar un pequeño espacio entre vision y visión*/
+.mision-vision {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Para darle un toque más bonito, coloque border radius
+para esos bordes redondeados y box-shadow para sombras */
+.cartas {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.reflexiones {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* el grid es de mucha utilidad para que los apartados de reflexión
+se acomoden solos según el tamñao de la pantalla, definiendo un mínimo
+de pixeles*/
+.contenedor-palabra {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.reflexion {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Controla el como se veran nuestras fotos, y evita que se estiren o deformen*/
+.reflexion img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.reflexion h3 {
+    margin: 15px 10px 5px;
+}
+
+.reflexion p {
+    margin: 0 15px 20px;
+}
+
+/*Con toques similares al encabezado, además de usar el margin para
+separar tanto cuerpo como final de nuestra propia estructura */
+footer {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+.versiones {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+}
+
+.mensaje {
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 12px;
+    color: #f5f5f5;
+}
+
+
+.form-sugerencias {
+    max-width: 380px;
+    margin: 15px auto;
+}
+
+.form-sugerencias label {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+.form-sugerencias input,
+.form-sugerencias textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+.form-sugerencias button {
+    margin-top: 12px;
+    width: 100%;
+    padding: 8px;
+    background: #ecf0f1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Esto indica al navegador que si la pantalla es de menos de 700px
+cambiaria la información a columna, evitando errores visuales*/
+@media (max-width: 700px) {
+    .info {
+        flex-direction: column;
+        align-items: center;
+    }
+}

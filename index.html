@@ -1,0 +1,116 @@
+<!--Define el tipo del documento, sin este practicamente todo lo demás no funcionaria, indicando
+al navegador como interpretar nuestro archivo. -->
+<!DOCTYPE html>
+
+<!--Este nos permite agregar caracteres como los acentos, ñ y símbolos sin presentar los errores-->
+<html lang="es">
+<head>
+
+    <!-- Nos ayuda a ajustar el contenido al tamaño de las pantallas (pc, teléfono, tablet)-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Este sera el título que aparecera en nuestra página web-->
+    <title>Camino de Fe</title>
+
+    <!--Esto permite enlazar el archivo css externo donde definimos tanto estilo como diseño-->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Aqui vemos el nombre del proyecto (encabezado), 
+    contando con una pequeña descripción -->
+<header class="encabezado">
+    <h1>Camino de Fe</h1>
+    <p>Valores y reflexiones bíblicas para la vida diaria</p>
+</header>
+
+<!--Ahora contamos con section para poder dividir el contenido por secciones
+en este caso para separar los bloques de Misión y Visión-->
+<section class="mision-vision">
+
+<!-- el comando div es considerado un contenedor general para agrupar
+las reflexiones de mi página-->
+    <div class="cartas">
+        <h2>Misión</h2>
+        <p>Transmitir mensajes de esperanza, amor y respeto a través de versículos de la Biblia.</p>
+    </div>
+
+    <div class="cartas">
+        <h2>Visión</h2>
+        <p>Inspirar a las personas a vivir con fe, valores y compromiso.</p>
+    </div>
+</section>
+
+<section class="reflexiones">
+    <h2>Reflexiones de la palabra de nuestro Dios</h2>
+
+    <div class="contenedor-palabra">
+
+        <!--Ahora se uso el apartado de article como uso correcto de las 
+        etiquetas de mi página, como algo que ya te avisa cual es el tipo de contenido-->
+        <article class="reflexion">
+
+            <!-- Cada uno de las reflexiones cuenta con una imagen determinada
+             en formato png y gift, además de los respectivos parrafos-->
+            <img src="imgs/amordivino.png" alt="Amor">
+            <h3>El valor del amor</h3>
+            <p>Reflexión basada en 1 Corintios 13:4-6 El amor es sufrido, es benigno; el amor no tiene envidia,
+                el amor no es jactancioso, no se envanece; no hace nada indebido,
+                no busca lo suyo, no se irrita, no guarda rencor;
+                no se goza de la injusticia, mas se goza de la verdad.</p>
+        </article>
+
+        <article class="reflexion">
+            <img src="imgs/esperanza.png" alt="Fe">
+            <h3>La fe en tiempos difíciles</h3>
+            <p>Hebreos 11:1 Es pues la fe la certeza de lo que se espera,
+                la convicción de lo que no se ve.</p>
+        </article>
+
+        <article class="reflexion">
+            <img src="imgs/humildad.gif" alt="Humildad">
+            <h3>Respeto y humildad</h3>
+            <p>Filipenses 2:3 Nada hagáias por contienda o vanagloria, antes bien con humildad   .</p>
+        </article>
+    </div>
+</section>
+
+<!--Define el final de nuestra página para agregar los derechos reservados
+versiones de la biblia, mensajes, entre muchas otras opciones dependiendo 
+de la página que hayamos creado-->
+<footer>
+    <p> 2026 Camino de Fe. Todos los derechos reservados.</p>
+
+<!-- permite al ingresar información mediante distintos campos. Se utiliza la etiqueta form para agrupar los datos, label para indicar qué debe
+escribirse en cada campo, input y textarea para capturar la información del usuario
+y un botón para enviar los datos. Mejorando experiencia de la página-->
+<form class="form-sugerencias">
+        <h3>Sugerir tema bíblico</h3>
+
+        <label for="nombre-sug">Nombre</label>
+        <input type="text" id="nombre-sug" required>
+
+        <label for="tema-sug">Tema o versículo</label>
+        <textarea id="tema-sug" rows="3" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <!--Contamos con un pequeño comando llamado br para un salto de línea
+    pero esto solo si es parte del contenido y no debe usarse seguido-->
+    <p class="versiones">
+        Versiones de la Biblia recomendadas para estudio:<br>
+        Reina-Valera 1960 · Nueva Versión Internacional · Biblia de Jerusalén
+    </p>
+
+    <p class="mensaje">
+        “Tu palabra es una lámpara a mis pies y una luz en mi camino.” Salmos 119:105
+    </p>
+</footer>
+
+
+</body>
+</html>
+
+
